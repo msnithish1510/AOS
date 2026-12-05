@@ -368,7 +368,7 @@ function App() {
             <div className="loading-screen">
                 <div className="loading-logo">S</div>
                 <div className="loading-spinner"></div>
-                <h2>SentinelOps</h2>
+                <h2>AOS</h2>
                 <p>Connecting to monitoring services...</p>
             </div>
         );
@@ -387,10 +387,10 @@ function App() {
             {/* SIDEBAR */}
             <aside className={`sidebar ${mobileMenuOpen ? "sidebar-open" : ""}`}>
                 <div className="brand">
-                    <div className="brand-icon">S</div>
+                    <div className="brand-icon">A</div>
 
                     <div>
-                        <h2>SentinelOps</h2>
+                        <h2>AOS</h2>
                         <span>AI OPERATIONS</span>
                     </div>
 
@@ -432,7 +432,7 @@ function App() {
                     </div>
 
                     <div className="sidebar-footer">
-                        <span>SentinelOps AI</span>
+                        <span>AOS AI</span>
                         <span>Version 1.0</span>
                     </div>
                 </div>

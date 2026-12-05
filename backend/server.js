@@ -29,7 +29,7 @@ app.use("/api/operations", operationsRoutes);
 
 // Home API
 app.get("/", (req, res) => {
-    res.send("Welcome to AOS - SentinelOps AI");
+    res.send("Welcome to AOS - AOS AI");
 });
 
 // Backend health API

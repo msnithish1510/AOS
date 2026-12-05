@@ -17,7 +17,7 @@ async function generateRecoveryPlan(incident) {
                     model: "qwen3.5-397b",
 
                     instructions: `
-You are SentinelOps AI Recovery Planning Agent.
+You are AOS AI Recovery Planning Agent.
 
 Your job is to create a safe recovery plan
 for the incident provided.

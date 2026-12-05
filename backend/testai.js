@@ -2,7 +2,7 @@
 const { getAIDiagnosis } = require("./services/aidiagnosis");
 
 async function testAI() {
-    console.log("Testing SentinelOps AI...\n");
+    console.log("Testing AOS AI...\n");
 
     const alert = `
 Service: Demo Application

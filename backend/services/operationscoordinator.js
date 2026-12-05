@@ -10,7 +10,7 @@ async function coordinateOperations(operationData) {
 
         const prompt = `
 You are Agent 5, the Operations Coordinator
-of SentinelOps AI.
+of SentinelOp AI.
 
 Your job is to coordinate the outputs of four agents.
 

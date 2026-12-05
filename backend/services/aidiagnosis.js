@@ -16,7 +16,7 @@ async function getAIDiagnosis(alert) {
 
                     
 instructions: `
-You are SentinelOps AI, an expert server incident diagnosis assistant.
+You are AOS AI, an expert server incident diagnosis assistant.
 
 Analyze the current monitoring alert using the incident intelligence dataset.
 
